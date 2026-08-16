@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "functions": {
+    "server.js": {
+      "includeFiles": "db.json"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/server.js"
+    },
+    {
+      "source": "/((?!api/|css/|js/|manifest.json|favicon.ico).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
